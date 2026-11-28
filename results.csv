@@ -1,0 +1,5 @@
+example,change,workload,policy,first_length,A_cycles,B_cycles,cycles_saved,cycle_reduction_pct
+dram-clock-short,dram_freq 940 -> 1880 MHz,slots,default,128,3979811,3882352,97459,2.44883
+dram-clock-long,dram_freq 940 -> 1880 MHz,slots,default,4096,5074390,4860241,214149,4.22019
+controller-swap,swap NoC endpoints 4 and 5,slots,topology,4096,5132589,5164094,-31505,-0.61382
+ramulator-timing,HBM2_1.8Gbps -> HBM2_2Gbps,matched,topology,128,4041423,4038175,3248,0.08037
